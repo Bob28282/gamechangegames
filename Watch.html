@@ -22,24 +22,3 @@
     <mux-data></mux-data>
   </video-skin>
 </video-player>
- 
-// npm install @videojs/react @videojs/mux-video @videojs/mux-data
-import '@videojs/react/video/skin.css';
-import { VideoPlayer, VideoSkin } from '@videojs/react/video';
-import { MuxVideo } from '@videojs/react/media/mux-video';
-import { MuxData } from '@videojs/react/extensions/mux-data';
-
-export default function Player() {
-  return (
-    <VideoPlayer>
-      <VideoSkin style={{ width: '100%', aspectRatio: '16 / 9' }}>
-        <MuxVideo
-          source={{ playbackId: 'rR8P8mSaKDzz02TsftugTUdI00cQPJX00oy' }}
-          playsInline
-          crossOrigin="anonymous"
-        />
-        <MuxData />
-      </VideoSkin>
-    </VideoPlayer>
-  );
-}
